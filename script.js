@@ -110,7 +110,7 @@ themeToggle.addEventListener('click', () => {
 
 /* ============ TYPING ANIMATION ============ */
 const typingText = document.getElementById('typingText');
-const phrases = ['Python Developer', 'Data Analyst', 'Machine Learning Enthusiast', 'Data Science Student', 'Problem Solver'];
+const phrases = ['Full Stack Developer', 'AI Engineer', 'Backend Developer', 'Machine Learning Enthusiast', 'Python Developer'];
 let phraseIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
