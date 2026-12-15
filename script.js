@@ -208,12 +208,8 @@ backToTop.addEventListener('click', () => {
 });
 
 /* ============ DOWNLOAD RESUME ============ */
-document.getElementById('downloadResume').addEventListener('click', (e) => {
-  e.preventDefault();
-  showToast('Resume download will start shortly...', 'success');
-  // In production, link to actual resume PDF
-  // window.location.href = 'resume.pdf';
-});
+// The anchor's native download attribute handles the resume download.
+// Avoid preventing the default click behavior here.
 
 /* ============ TOAST ============ */
 function showToast(message, type = 'success') {
