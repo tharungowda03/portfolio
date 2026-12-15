@@ -110,7 +110,7 @@ themeToggle.addEventListener('click', () => {
 
 /* ============ TYPING ANIMATION ============ */
 const typingText = document.getElementById('typingText');
-const phrases = ['Python Developer', 'Data Analyst', 'Machine Learning Enthusiast', 'Data Science Student', 'Problem Solver'];
+const phrases = ['Full Stack Developer', 'AI Engineer', 'Backend Developer', 'Machine Learning Enthusiast', 'Python Developer'];
 let phraseIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
@@ -208,12 +208,8 @@ backToTop.addEventListener('click', () => {
 });
 
 /* ============ DOWNLOAD RESUME ============ */
-document.getElementById('downloadResume').addEventListener('click', (e) => {
-  e.preventDefault();
-  showToast('Resume download will start shortly...', 'success');
-  // In production, link to actual resume PDF
-  // window.location.href = 'resume.pdf';
-});
+// The anchor's native download attribute handles the resume download.
+// Avoid preventing the default click behavior here.
 
 /* ============ TOAST ============ */
 function showToast(message, type = 'success') {
