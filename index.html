@@ -196,7 +196,7 @@
 </div>
       <div class="about-stats">
         <a href="#projects" class="stat-box stat-box-link">
-          <div class="stat-number" data-count="3">0</div>
+          <div class="stat-number" data-count="7">0</div>
           <div class="stat-label">Projects</div>
         </a>
         <a href="#certificates" class="stat-box stat-box-link">
@@ -311,80 +311,179 @@
 </section>
 
 <!-- PROJECTS SECTION -->
-<section id="projects">
+<section class="section" id="projects">
   <div class="section-header reveal">
     <span class="section-label">My Work</span>
     <h2 class="section-title">Featured Projects</h2>
-    <p class="section-subtitle">A showcase of projects where I applied data science and development skills</p>
+    <p class="section-subtitle">Selected full-stack, AI, and machine learning projects — including collaborative team contributions.</p>
   </div>
 
   <div class="projects-grid">
-    <div class="project-card reveal">
-      <div class="project-image">
+
+    <article class="project-card reveal">
+      <div class="project-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><path d="M8 16h.01M16 16h.01"></path></svg>
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">Maddy AI</h3>
+        <p class="project-description">A full-stack AI chat application with persistent conversations, user-specific chat history, and model selection across Gemini, Groq, OpenAI, and OpenRouter.</p>
+        <div class="project-tech">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">SQLAlchemy</span>
+          <span class="tech-tag">AI APIs</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/tharungowda03/Maddy" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Maddy AI source code on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://maddy-hcs6.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-link">Live Demo</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal reveal-delay-1">
+      <div class="project-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 4c-8 0-14 3-14 10a6 6 0 006 6c7 0 8-8 8-16z"></path><path d="M4 21c3-6 7-9 13-13"></path></svg>
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">Agriculture Assistant SLM</h3>
+        <p class="project-description"><strong>Collaborative team project</strong> · Contributed to a team-built agriculture-focused assistant using a Qwen2.5-3B model fine-tuned with LoRA. The application connects a React frontend to a FastAPI backend and local Ollama inference.</p>
+        <div class="project-tech">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">Qwen2.5-3B</span>
+          <span class="tech-tag">LoRA</span>
+          <span class="tech-tag">Ollama</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Aruna45-star/Agriculture-Assistant-SLM" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Agriculture Assistant SLM source code on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal reveal-delay-2">
+      <div class="project-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11h18v9H3zM3 11a3 3 0 016 0 3 3 0 016 0 3 3 0 016 0M7 4v2m5-4v3m5-1v2"></path></svg>
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">Cake Box Bakery</h3>
+        <p class="project-description">A full-stack bakery platform with a customer storefront, product catalogue, ordering, custom cake requests, owner operations, and a RAG-based business assistant.</p>
+        <div class="project-tech">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Vite</span>
+          <span class="tech-tag">Tailwind CSS</span>
+          <span class="tech-tag">Supabase</span>
+          <span class="tech-tag">RAG</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/tharungowda03/Cake-box-bakery" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Cake Box Bakery source code on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="project-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M8 4v5"></path></svg>
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">C4GT KIET HUB</h3>
+        <p class="project-description"><strong>Collaborative team project</strong> · Contributed to a collaborative learning and performance management platform for Admin, Team Lead, and Student roles, with cohort coordination, task delegation, resources, and progress tracking.</p>
+        <div class="project-tech">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Vite</span>
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Express</span>
+          <span class="tech-tag">MongoDB</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/PalaniRahulDravid/C4GT-KIET-HUB" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View C4GT KIET HUB source code on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal reveal-delay-1">
+      <div class="project-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"></rect><path d="M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2M12 10v6m3-3h-6"></path></svg>
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">Salary Prediction</h3>
+        <p class="project-description">An end-to-end salary prediction application with a machine learning pipeline and a React dashboard, served through a FastAPI backend.</p>
+        <div class="project-tech">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Scikit-Learn</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">React</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/tharungowda03/Salary-prediction" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Salary Prediction source code on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal reveal-delay-2">
+      <div class="project-image" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path></svg>
+      </div>
+      <div class="project-content">
+        <h3 class="project-title">Sentiment Analysis</h3>
+        <p class="project-description">An NLP project that classifies text sentiment using TF-IDF features and machine learning, with a Flask-based application interface.</p>
+        <div class="project-tech">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">NLP</span>
+          <span class="tech-tag">TF-IDF</span>
+          <span class="tech-tag">Scikit-Learn</span>
+          <span class="tech-tag">Flask</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/tharungowda03/sentiment-analysis" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Sentiment Analysis source code on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            GitHub
+          </a>
+          
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="project-image" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
       </div>
       <div class="project-content">
         <h3 class="project-title">Sales Forecasting</h3>
-        <p class="project-description">Time-series analysis on retail sales data to identify seasonality, trends, and forecast future sales for business decision-making.</p>
+        <p class="project-description">A data science project exploring retail sales patterns, trends, and seasonality to forecast future sales and support business planning.</p>
         <div class="project-tech">
           <span class="tech-tag">Python</span>
           <span class="tech-tag">Pandas</span>
           <span class="tech-tag">Scikit-Learn</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/tharungowda03/sales-forecasting" rel="noopener noreferrer" target="_blank" class="project-link">
+          <a href="https://github.com/tharungowda03/sales-forecasting" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Sales Forecasting source code on GitHub">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
             GitHub
           </a>
+          
         </div>
       </div>
-    </div>
-
-    <div class="project-card reveal reveal-delay-1">
-      <div class="project-image">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"></path></svg>
-      </div>
-      <div class="project-content">
-        <h3 class="project-title">Sentiment Analysis</h3>
-        <p class="project-description">NLP-based sentiment analysis tool that classifies text as positive, negative, or neutral using machine learning techniques.</p>
-        <div class="project-tech">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">NLP</span>
-          <span class="tech-tag">Scikit-Learn</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/tharungowda03/sentiment-analysis" rel="noopener noreferrer" target="_blank" class="project-link">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card reveal reveal-delay-2">
-      <div class="project-image">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="10" rx="2"></rect><circle cx="12" cy="5" r="2"></circle><path d="M12 7v4"></path><line x1="8" y1="16" x2="8" y2="16"></line><line x1="16" y1="16" x2="16" y2="16"></line></svg>
-      </div>
-      <div class="project-content">
-        <h3 class="project-title">Maddy</h3>
-        <p class="project-description">An intelligent conversational chatbot built with Python, capable of understanding user queries and providing contextual responses.</p>
-        <div class="project-tech">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">NLP</span>
-          <span class="tech-tag">AI</span>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/tharungowda03/Maddy" rel="noopener noreferrer" target="_blank" class="project-link">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-          <a href="https://maddy-hcs6.onrender.com/" target="_blank" class="project-link">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-            Live Demo
-          </a>
-        </div>
-      </div>
-    </div>
+    </article>
   </div>
 </section>
 
